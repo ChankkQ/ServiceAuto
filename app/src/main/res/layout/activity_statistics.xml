@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 4: statistica service-ului auto -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StatisticsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:layout_marginTop="0dp"
+                android:text="@string/section_orders_by_status" />
+
+            <TextView
+                android:id="@+id/totalOrdersTextView"
+                style="@style/DetailValue"
+                android:textStyle="bold"
+                tools:text="Total comenzi: 6" />
+
+            <TextView
+                android:id="@+id/receivedTextView"
+                style="@style/DetailValue"
+                android:layout_marginTop="8dp"
+                tools:text="Primit: 2" />
+
+            <ProgressBar
+                android:id="@+id/receivedProgressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:progressTint="@color/status_received" />
+
+            <TextView
+                android:id="@+id/inProgressTextView"
+                style="@style/DetailValue"
+                android:layout_marginTop="8dp"
+                tools:text="În lucru: 2" />
+
+            <ProgressBar
+                android:id="@+id/inProgressProgressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:progressTint="@color/status_in_progress" />
+
+            <TextView
+                android:id="@+id/doneTextView"
+                style="@style/DetailValue"
+                android:layout_marginTop="8dp"
+                tools:text="Finalizat: 2" />
+
+            <ProgressBar
+                android:id="@+id/doneProgressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:progressTint="@color/status_done" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:layout_marginTop="0dp"
+                android:text="@string/section_finance" />
+
+            <TextView
+                android:id="@+id/financeTextView"
+                style="@style/DetailValue"
+                android:lineSpacingExtra="4dp"
+                tools:text="Valoarea tuturor comenzilor: ..." />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:layout_marginTop="0dp"
+                android:text="@string/section_popular" />
+
+            <TextView
+                android:id="@+id/popularTextView"
+                style="@style/DetailValue"
+                android:lineSpacingExtra="4dp"
+                tools:text="Cel mai solicitat serviciu: ..." />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_back" />
+    </LinearLayout>
+</ScrollView>

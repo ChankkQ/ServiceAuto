@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity 3: detaliile comenzii selectate -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".OrderDetailsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Antetul: imaginea automobilului + datele primite prin Intent -->
+        <LinearLayout
+            style="@style/Card"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/carImageView"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:contentDescription="@string/cd_car_image"
+                android:src="@drawable/ic_car" />
+
+            <TextView
+                android:id="@+id/headerClientTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/text_primary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                tools:text="Ion Popescu" />
+
+            <TextView
+                android:id="@+id/headerCarTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp"
+                tools:text="Dacia Logan • ABC 123" />
+
+            <TextView
+                android:id="@+id/statusTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_status_badge"
+                android:paddingStart="12dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="4dp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                tools:text="În lucru" />
+        </LinearLayout>
+
+        <!-- Clientul -->
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:layout_marginTop="0dp"
+                android:text="@string/section_client" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_phone" />
+
+            <TextView
+                android:id="@+id/phoneTextView"
+                style="@style/DetailValue"
+                tools:text="069123456" />
+        </LinearLayout>
+
+        <!-- Automobilul -->
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:layout_marginTop="0dp"
+                android:text="@string/section_car" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_car_info" />
+
+            <TextView
+                android:id="@+id/carInfoTextView"
+                style="@style/DetailValue"
+                tools:text="An: 2014 • Benzină • 185 000 km" />
+        </LinearLayout>
+
+        <!-- Lucrările -->
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                style="@style/SectionTitle"
+                android:layout_marginTop="0dp"
+                android:text="@string/section_works" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_receive_date" />
+
+            <TextView
+                android:id="@+id/receiveDateTextView"
+                style="@style/DetailValue"
+                tools:text="02.12.2026" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_services" />
+
+            <TextView
+                android:id="@+id/servicesTextView"
+                style="@style/DetailValue"
+                tools:text="• Schimb ulei și filtre — 650 MDL" />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_description" />
+
+            <TextView
+                android:id="@+id/descriptionTextView"
+                style="@style/DetailValue"
+                tools:text="Zgomot la frânare." />
+
+            <TextView
+                style="@style/DetailLabel"
+                android:text="@string/label_cost" />
+
+            <TextView
+                android:id="@+id/costDetailsTextView"
+                style="@style/DetailValue"
+                tools:text="Piese: 850 MDL" />
+
+            <TextView
+                android:id="@+id/totalCostTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/primary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                tools:text="Total: 2 700,00 MDL" />
+        </LinearLayout>
+
+        <!-- Acțiuni -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/callButton"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="@string/button_call" />
+
+            <Button
+                android:id="@+id/changeStatusButton"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/button_change_status" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/deleteButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/danger"
+                android:text="@string/button_delete" />
+
+            <Button
+                android:id="@+id/editButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/button_edit" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

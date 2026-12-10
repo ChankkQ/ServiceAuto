@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Service Auto</string>
+
+    <!-- Titlurile ecranelor -->
+    <string name="title_add_order">Comandă nouă</string>
+    <string name="title_edit_order">Modificarea comenzii</string>
+    <string name="title_statistics">Statistica service-ului</string>
+
+    <!-- Ecranul principal -->
+    <string name="hint_search">Căutare: client, automobil sau număr…</string>
+    <string name="label_status_filter">Status:</string>
+    <string name="empty_list">Nu există comenzi care corespund filtrului.</string>
+    <string name="button_add_order">+ Adaugă comandă</string>
+
+    <!-- Meniul aplicației -->
+    <string name="menu_add">Adaugă</string>
+    <string name="menu_sort">Sortare…</string>
+    <string name="menu_statistics">Statistică</string>
+    <string name="menu_about">Despre aplicație</string>
+
+    <!-- Meniul contextual -->
+    <string name="context_view">Vezi detalii</string>
+    <string name="context_edit">Modifică</string>
+    <string name="context_status">Schimbă statusul</string>
+    <string name="context_delete">Șterge</string>
+
+    <!-- Secțiuni -->
+    <string name="section_client">Clientul</string>
+    <string name="section_car">Automobilul</string>
+    <string name="section_works">Lucrări de reparație</string>
+    <string name="section_orders_by_status">Comenzi după status</string>
+    <string name="section_finance">Indicatori financiari</string>
+    <string name="section_popular">Cele mai solicitate</string>
+
+    <!-- Formularul comenzii -->
+    <string name="hint_client_name">Numele și prenumele clientului *</string>
+    <string name="hint_client_phone">Telefon * (ex.: 069123456)</string>
+    <string name="label_brand">Marca automobilului</string>
+    <string name="hint_car_model">Modelul * (ex.: Logan)</string>
+    <string name="hint_plate_number">Număr de înmatriculare * (ex.: ABC 123)</string>
+    <string name="hint_car_year">Anul fabricației *</string>
+    <string name="hint_mileage">Kilometraj, km *</string>
+    <string name="label_fuel">Tipul de combustibil</string>
+    <string name="fuel_petrol">Benzină</string>
+    <string name="fuel_diesel">Diesel</string>
+    <string name="fuel_hybrid">Hibrid</string>
+    <string name="fuel_electric">Electric</string>
+    <string name="button_pick_date">Alege data</string>
+    <string name="label_services">Servicii solicitate</string>
+    <string name="hint_parts_cost">Costul pieselor, MDL</string>
+    <string name="hint_description">Descrierea defectului</string>
+    <string name="label_urgent">Comandă urgentă (+20% la cost)</string>
+    <string name="button_save">Salvează</string>
+    <string name="button_cancel">Anulează</string>
+
+    <!-- Detaliile comenzii -->
+    <string name="label_phone">Telefon</string>
+    <string name="label_car_info">Anul, combustibilul, kilometrajul</string>
+    <string name="label_receive_date">Data primirii</string>
+    <string name="label_description">Descrierea defectului</string>
+    <string name="label_cost">Calculul costului</string>
+    <string name="button_call">Sună clientul</string>
+    <string name="button_change_status">Schimbă statusul</string>
+    <string name="button_edit">Modifică</string>
+    <string name="button_delete">Șterge</string>
+    <string name="button_back">Înapoi</string>
+
+    <!-- Descrieri pentru accesibilitate -->
+    <string name="cd_status_icon">Pictograma statusului comenzii</string>
+    <string name="cd_car_image">Imaginea automobilului</string>
+</resources>

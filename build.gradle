@@ -1,0 +1,4 @@
+// Fișierul de configurare de nivel superior al proiectului
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

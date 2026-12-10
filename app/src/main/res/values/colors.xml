@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF8F00</color>
+    <color name="background">#F2F4F7</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#DDE1E7</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="danger">#C62828</color>
+    <color name="status_received">#F57C00</color>
+    <color name="status_in_progress">#1976D2</color>
+    <color name="status_done">#2E7D32</color>
+    <color name="white">#FFFFFF</color>
+</resources>
